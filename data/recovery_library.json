@@ -1,0 +1,47 @@
+[
+  {
+    "category": "Diet",
+    "question": "Are there foods I must avoid after my transplant?",
+    "answer": "Avoid grapefruit, pomelo, and Seville (bitter) oranges entirely — they interfere with anti-rejection medication. Practice food safety: no unpasteurized dairy or juice, no raw or undercooked meat, eggs, or seafood, and wash all produce well. Limit high-sodium foods to help control blood pressure."
+  },
+  {
+    "category": "Diet",
+    "question": "Can I drink alcohol?",
+    "answer": "Discuss any alcohol with your transplant team. Many medications stress the liver and kidneys, and alcohol can interfere with them. If permitted at all, it is usually only in small, infrequent amounts."
+  },
+  {
+    "category": "Wound Care",
+    "question": "How do I care for my incision?",
+    "answer": "Keep the incision clean and dry. Wash gently with mild soap and water, pat dry, and avoid soaking (no baths, pools, or hot tubs) until cleared. Do not apply lotions or powders unless instructed."
+  },
+  {
+    "category": "Wound Care",
+    "question": "What signs of infection should prompt a call?",
+    "answer": "Call your team for increasing redness, warmth, swelling, or pain at the site; drainage or a foul odor; the incision opening; or a fever of 100.4 F (38 C) or higher. Early infection signs matter more for transplant patients because immunosuppressants blunt your response."
+  },
+  {
+    "category": "Activity",
+    "question": "When can I return to exercise?",
+    "answer": "Start with short, frequent walks and increase gradually. Avoid lifting more than about 10 pounds for the first 6 to 8 weeks to protect your incision. Avoid contact sports and strenuous core activity until your surgeon clears you."
+  },
+  {
+    "category": "Activity",
+    "question": "When can I drive again?",
+    "answer": "Do not drive while taking narcotic pain medication or until you can move freely and react quickly without incision pain — often around 2 to 4 weeks. Confirm timing with your team."
+  },
+  {
+    "category": "Medication",
+    "question": "What if I miss a dose of my immunosuppressant?",
+    "answer": "Take it as soon as you remember unless it is close to the next dose — never double up. Missed anti-rejection doses are a leading cause of complications, so log it and tell your team if misses happen. Use the reminders in this app and reorder refills early."
+  },
+  {
+    "category": "Medication",
+    "question": "Can I take over-the-counter medicines?",
+    "answer": "Always check first. Avoid NSAIDs like ibuprofen and naproxen (kidney risk) and herbal products like St. John's Wort. Acetaminophen is usually preferred for pain or fever. Use this app's interaction checker and confirm with your pharmacist or team."
+  },
+  {
+    "category": "Monitoring",
+    "question": "Why do I need such frequent lab work?",
+    "answer": "Weekly labs track your immunosuppressant drug levels and organ function so doses can be fine-tuned. Levels that are too low risk rejection; too high risks toxicity and infection. Logging results here helps you see trends over time."
+  }
+]

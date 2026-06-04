@@ -1,0 +1,74 @@
+[
+  {
+    "substance": "Grapefruit",
+    "aliases": ["grapefruit juice", "pomelo"],
+    "type": "food",
+    "severity": "high",
+    "interacts_with": ["Tacrolimus", "Cyclosporine", "Sirolimus", "Everolimus"],
+    "note": "Inhibits CYP3A4, sharply raising immunosuppressant blood levels and toxicity risk. Avoid entirely."
+  },
+  {
+    "substance": "Seville Orange",
+    "aliases": ["bitter orange", "marmalade orange"],
+    "type": "food",
+    "severity": "high",
+    "interacts_with": ["Tacrolimus", "Cyclosporine", "Sirolimus"],
+    "note": "Same CYP3A4 inhibition as grapefruit. Avoid juices and marmalades made from bitter oranges."
+  },
+  {
+    "substance": "St. John's Wort",
+    "aliases": ["hypericum"],
+    "type": "supplement",
+    "severity": "high",
+    "interacts_with": ["Tacrolimus", "Cyclosporine", "Sirolimus", "Everolimus", "Mycophenolate"],
+    "note": "Strong CYP3A4 inducer that can drop immunosuppressant levels and trigger rejection. Contraindicated."
+  },
+  {
+    "substance": "Ibuprofen",
+    "aliases": ["advil", "motrin", "nsaid"],
+    "type": "drug",
+    "severity": "moderate",
+    "interacts_with": ["Tacrolimus", "Cyclosporine"],
+    "note": "NSAIDs can reduce kidney blood flow and compound calcineurin-inhibitor nephrotoxicity. Prefer acetaminophen unless your team approves."
+  },
+  {
+    "substance": "Naproxen",
+    "aliases": ["aleve", "nsaid"],
+    "type": "drug",
+    "severity": "moderate",
+    "interacts_with": ["Tacrolimus", "Cyclosporine"],
+    "note": "Same NSAID-related kidney risk as ibuprofen."
+  },
+  {
+    "substance": "Antacids",
+    "aliases": ["tums", "calcium carbonate", "magnesium hydroxide"],
+    "type": "drug",
+    "severity": "low",
+    "interacts_with": ["Mycophenolate"],
+    "note": "Magnesium/aluminum antacids can lower mycophenolate absorption. Separate dosing by at least 2 hours."
+  },
+  {
+    "substance": "Clarithromycin",
+    "aliases": ["biaxin"],
+    "type": "drug",
+    "severity": "high",
+    "interacts_with": ["Tacrolimus", "Cyclosporine", "Sirolimus"],
+    "note": "Macrolide CYP3A4 inhibitor that markedly raises immunosuppressant levels. Requires dose adjustment and monitoring."
+  },
+  {
+    "substance": "Potassium Supplements",
+    "aliases": ["potassium chloride", "salt substitute"],
+    "type": "supplement",
+    "severity": "moderate",
+    "interacts_with": ["Tacrolimus", "Cyclosporine"],
+    "note": "Calcineurin inhibitors already retain potassium; added potassium risks hyperkalemia."
+  },
+  {
+    "substance": "Acetaminophen",
+    "aliases": ["tylenol", "paracetamol"],
+    "type": "drug",
+    "severity": "low",
+    "interacts_with": [],
+    "note": "Generally the preferred OTC pain/fever option post-transplant when used at recommended doses."
+  }
+]
